@@ -31,6 +31,7 @@ export default function WaktuSolat() {
     { file: "ios-prayer-times.webp", label: "Daily prayer times and next-prayer countdown" },
     { file: "ios-qiblah.webp", label: "Qiblah bearing from true north" },
     { file: "ios-zones.webp", label: "Prayer-zone selection" },
+    { file: "ios-widget.webp", label: "Waktu Solat widget on the iPhone Home Screen" },
   ];
 
   return (
@@ -175,7 +176,7 @@ export default function WaktuSolat() {
         <div className="sh" style={{ paddingTop: 0, paddingBottom: "24px" }}>
           <span className="tag xs up">{"// interface_telemetry"}</span>
           <h2 className="rv">App screens <span className="o">in action.</span></h2>
-          <span className="xs up dim right">03 captures</span>
+          <span className="xs up dim right">04 captures</span>
         </div>
         <div className="gallery-grid">
           {screens.map(({ file, label }) => (
