@@ -2,14 +2,14 @@ import { Link } from "react-router-dom";
 import SEO from "../components/SEO.jsx";
 
 export default function WaktuSolat() {
-  const title = "Waktu Solat App — Expo & React Native";
+  const title = "Waktu Solat by RA — Prayer Times & Qiblah";
   const description =
-    "Malaysia prayer time app with countdowns, daily timetable, Qiblah finder, widgets, and notifications. Built with Expo and React Native.";
+    "Malaysia prayer time app with countdowns, daily timetable, Qiblah finder, widgets, and notifications. Built with Flutter for Android and iOS.";
 
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
-    name: "Waktu Solat",
+    name: "Waktu Solat by RA",
     applicationCategory: "LifestyleApplication",
     operatingSystem: "Android, iOS",
     description,
@@ -27,7 +27,11 @@ export default function WaktuSolat() {
     image: "https://rusdy.com/assets/waktusolat.jpg",
   };
 
-  const screens = [1, 2, 3, 4];
+  const screens = [
+    { file: "ios-prayer-times.webp", label: "Daily prayer times and next-prayer countdown" },
+    { file: "ios-qiblah.webp", label: "Qiblah bearing from true north" },
+    { file: "ios-zones.webp", label: "Prayer-zone selection" },
+  ];
 
   return (
     <>
@@ -58,9 +62,9 @@ export default function WaktuSolat() {
               <span className="o">Solat</span><span className="acc">.</span>
             </h1>
             <p className="lead">
-              A Malaysia prayer times app built with Expo and React Native. It delivers pinpoint
-              accurate prayer schedules, next-prayer countdown, Qiblah compass, reminders, and
-              home-screen widgets that stay in real-time sync.
+              Waktu Solat by RA is a Flutter app for daily prayer times, Qiblah, and reminders.
+              It uses JAKIM e-Solat schedules for Malaysia and keeps downloaded timetables
+              available offline.
             </p>
 
             <div className="case-meta-box">
@@ -69,7 +73,7 @@ export default function WaktuSolat() {
                   <tr>
                     <td>PLATFORM</td>
                     <td>
-                      <span className="ok">Android + iOS</span> (Expo / React Native)
+                      <span className="ok">Android + iOS</span> (Flutter)
                     </td>
                   </tr>
                   <tr>
@@ -78,11 +82,11 @@ export default function WaktuSolat() {
                   </tr>
                   <tr>
                     <td>DATA PIPELINE</td>
-                    <td>Official Malaysia e-Solat API with offline caching &amp; background refresh</td>
+                    <td>Official Malaysia e-Solat API with offline caching and automatic yearly downloads when the app is active</td>
                   </tr>
                   <tr>
                     <td>STATUS</td>
-                    <td><span className="led"></span><span className="ok">LIVE IN PRODUCTION</span></td>
+                    <td><span className="led"></span><span className="ok">AVAILABLE ON GOOGLE PLAY</span></td>
                   </tr>
                 </tbody>
               </table>
@@ -131,8 +135,8 @@ export default function WaktuSolat() {
           <h3 style={{ marginTop: "12px" }}>What I built</h3>
           <ul>
             <li>Prayer time schedule with next prayer countdown and daily timetable.</li>
-            <li>Qiblah direction finder with digital compass calibration and smooth gyro heading.</li>
-            <li>Home-screen widgets for quick glance updates every 15 minutes.</li>
+            <li>Qiblah compass with a fixed true-north diagram when live heading is unavailable.</li>
+            <li>Home-screen widgets with compact, wide, and grid layouts.</li>
             <li>Notification scheduling and azan audio triggers for daily prayer times.</li>
             <li>Zone picker supporting all Malaysian states and federal territories.</li>
           </ul>
@@ -141,11 +145,11 @@ export default function WaktuSolat() {
           <span className="tag xs up">[02] // engineering</span>
           <h3 style={{ marginTop: "12px" }}>Technical highlights</h3>
           <ul>
-            <li>Expo + React Native architecture with localized Malay and English labels.</li>
-            <li>Widget data pipeline that syncs app state seamlessly to Android and iOS widgets.</li>
-            <li>GPS-assisted zone auto-detection and Hijri lunar date calculations.</li>
+            <li>Flutter and Dart with Malay, English, and Indonesian interface options.</li>
+            <li>Native widgets for Android and WidgetKit for iOS.</li>
+            <li>Location-assisted zone selection and Hijri dates.</li>
             <li>Resilient API-driven updates using the official JAKIM e-Solat endpoint.</li>
-            <li>Lightweight bundle with instant cold-start time and minimal battery consumption.</li>
+            <li>Date lookups accept Malay, English, and ISO formats.</li>
           </ul>
         </div>
       </section>
@@ -154,11 +158,11 @@ export default function WaktuSolat() {
       <section className="case-stack-sec px rv">
         <div>
           <span className="tag xs up">{"// stack_architecture"}</span>
-          <h4 style={{ marginTop: "8px" }}>Expo + React Native, built for accuracy and widgets</h4>
+          <h4 style={{ marginTop: "8px" }}>Flutter with native widgets</h4>
         </div>
         <div className="chips">
-          <span className="chip">Expo</span>
-          <span className="chip">React Native</span>
+          <span className="chip">Flutter</span>
+          <span className="chip">Dart</span>
           <span className="chip">iOS Widgets</span>
           <span className="chip">Android Widgets</span>
           <span className="chip">Compass API</span>
@@ -171,19 +175,19 @@ export default function WaktuSolat() {
         <div className="sh" style={{ paddingTop: 0, paddingBottom: "24px" }}>
           <span className="tag xs up">{"// interface_telemetry"}</span>
           <h2 className="rv">App screens <span className="o">in action.</span></h2>
-          <span className="xs up dim right">04 captures</span>
+          <span className="xs up dim right">03 captures</span>
         </div>
         <div className="gallery-grid">
-          {screens.map((num) => (
-            <div className="gallery-item rv" key={num}>
+          {screens.map(({ file, label }) => (
+            <div className="gallery-item rv" key={file}>
               <div className="shot">
                 <img
-                  src={`/projects/waktusolat/${num}.png`}
-                  alt={`Waktu Solat interface capture 0${num}`}
+                  src={`/projects/waktusolat/${file}`}
+                  alt={label}
                   loading="lazy"
                 />
                 <span className="hud"></span>
-                <span className="lbl">screen_0{num}.png</span>
+                <span className="lbl">{label}</span>
               </div>
             </div>
           ))}

@@ -29,7 +29,7 @@ export default function WaktuSolatPrivacy() {
             <h1>Privacy Policy</h1>
             <div className="doc-meta">
               <span>App: <b>Waktu Solat</b></span>
-              <span>Updated: <b>January 14, 2026</b></span>
+              <span>Updated: <b>December 26, 2026</b></span>
               <span>Telemetry: <b className="ok">NO TRACKING / LOCAL FIRST</b></span>
             </div>
           </div>
@@ -44,9 +44,10 @@ export default function WaktuSolatPrivacy() {
             <div className="doc-box">
               <h3>1.1 Foreground Location (Optional)</h3>
               <p>
-                When you tap &quot;Use my current location,&quot; the App queries GPS coordinates strictly in the foreground
-                to match your Malaysian district with the corresponding JAKIM prayer zone. Your exact coordinates are never
-                logged or sent to remote servers.
+                When you use current location or open the Qiblah finder, the app accesses your location in the
+                foreground with your permission. Zone detection may use your device platform&apos;s geocoding service
+                to identify your area. The app calculates the Qiblah bearing on your device. We do not log or store
+                your precise coordinates on our servers. Schedule requests use the selected prayer zone or city identifier.
               </p>
             </div>
 
@@ -74,14 +75,14 @@ export default function WaktuSolatPrivacy() {
                 <tbody>
                   <tr>
                     <td style={{ padding: "10px 14px" }}>LOCATION (FOREGROUND)</td>
-                    <td style={{ padding: "10px 14px" }}>Used on-demand strictly to detect your prayer zone code.</td>
+                    <td style={{ padding: "10px 14px" }}>Used to locate your prayer zone and calculate the Qiblah bearing.</td>
                   </tr>
                   <tr>
                     <td style={{ padding: "10px 14px" }}>POST NOTIFICATIONS</td>
                     <td style={{ padding: "10px 14px" }}>Schedules local alarms on your device when prayer time arrives.</td>
                   </tr>
                   <tr>
-                    <td style={{ padding: "10px 14px" }}>EXACT ALARMS</td>
+                    <td style={{ padding: "10px 14px" }}>EXACT ALARMS (ANDROID)</td>
                     <td style={{ padding: "10px 14px" }}>Ensures accurate azan timing without OS battery-saver delays.</td>
                   </tr>
                 </tbody>

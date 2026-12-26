@@ -94,7 +94,7 @@ const workItems = [
     category: "Mobile app",
     description:
       "Malaysia prayer-times app with next-prayer countdown, daily timetable, Qiblah direction, and home-screen widgets.",
-    chips: ["expo", "react-native", "widgets"],
+    chips: ["flutter", "dart", "widgets"],
     href: "/waktusolat",
     linkLabel: "open case_study →",
     image: "/assets/waktusolat.jpg",
